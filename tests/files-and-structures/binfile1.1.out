@@ -1,0 +1,16 @@
+Enter the roll number of the student:
+Enter the name of the student:
+Enter the marks of the student:
+Value added successfully
+Enter the roll number of the student:
+Enter the name of the student:
+Enter the marks of the student:
+Value added successfully
+Roll 	 Name 		 Marks
+5 	 Asha 		 60
+3 	 Ravi 		 70
+Enter the new score:
+Record updated successfully
+Roll 	 Name 		 Marks
+5 	 Asha 		 95
+3 	 Ravi 		 70

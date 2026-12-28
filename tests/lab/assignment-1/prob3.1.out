@@ -1,0 +1,51 @@
+Program to dynamically allocate memory for 2D matrix by different methods:
+Enter 1 to use the array of pointer method
+Enter 2 to use the pointer to pointer method using 2 malloc statement
+Enter 3 to use the pointer to pointer method using 1 malloc statement
+Enter 4 to use the pointer to an array method
+Enter 5 to exit the program
+Enter your choice: 2D dynamic memory allocation using array of pointers method:
+Enter the number of rows: Enter the number of columns: Enter the values:
+The required values are:
+1 2 
+3 4 
+Program to dynamically allocate memory for 2D matrix by different methods:
+Enter 1 to use the array of pointer method
+Enter 2 to use the pointer to pointer method using 2 malloc statement
+Enter 3 to use the pointer to pointer method using 1 malloc statement
+Enter 4 to use the pointer to an array method
+Enter 5 to exit the program
+Enter your choice: 2D dynamic memory allocation by pointer to pointer method using two malloc statement:
+Enter the number of rows: Enter the number of columns: Enter the values:
+The required values are:
+1 2 
+3 4 
+Program to dynamically allocate memory for 2D matrix by different methods:
+Enter 1 to use the array of pointer method
+Enter 2 to use the pointer to pointer method using 2 malloc statement
+Enter 3 to use the pointer to pointer method using 1 malloc statement
+Enter 4 to use the pointer to an array method
+Enter 5 to exit the program
+Enter your choice: 2D dynamic memory allocation by pointer to pointer method using one malloc statement:
+Enter the number of rows: Enter the number of columns: Enter the values:
+The required values are:
+1 2 3 
+4 5 6 
+Program to dynamically allocate memory for 2D matrix by different methods:
+Enter 1 to use the array of pointer method
+Enter 2 to use the pointer to pointer method using 2 malloc statement
+Enter 3 to use the pointer to pointer method using 1 malloc statement
+Enter 4 to use the pointer to an array method
+Enter 5 to exit the program
+Enter your choice: 2D dynamic memory allocation by using pointer to a array:
+Enter the number of rows: Enter the number of columns: Enter the values:
+The required values are:
+1 2 
+3 4 
+Program to dynamically allocate memory for 2D matrix by different methods:
+Enter 1 to use the array of pointer method
+Enter 2 to use the pointer to pointer method using 2 malloc statement
+Enter 3 to use the pointer to pointer method using 1 malloc statement
+Enter 4 to use the pointer to an array method
+Enter 5 to exit the program
+Enter your choice: Thank You 

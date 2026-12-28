@@ -1,0 +1,13 @@
+Enter the number of persons: 
+Enter the data of the persons: 
+Enter the name of the person: 
+Enter the age of the person: 
+Enter the name of the person: 
+Enter the age of the person: 
+Enter the name of the person: 
+Enter the age of the person: 
+The value in the ascending order is :
+
+ Sorted data sorted by ages is: Ravi 20
+ Sorted data sorted by ages is: Meera 25
+ Sorted data sorted by ages is: Asha 30

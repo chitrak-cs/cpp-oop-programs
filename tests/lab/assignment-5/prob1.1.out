@@ -1,0 +1,18 @@
+
+All Students:
+Roll: 1, Name: Alice
+Roll: 2, Name: Bob
+Roll: 3, Name: Charlie
+
+All Subjects:
+Code: 101, Subject: Math
+Code: 102, Subject: Physics
+Code: 103, Subject: Chemistry
+Student: Alice
+Subject choosen: 
+Code: 101, Subject: Math
+Code: 102, Subject: Physics
+Subject : Physics
+Students who chose this subject: 
+Roll: 1, Name: Alice
+Roll: 2, Name: Bob

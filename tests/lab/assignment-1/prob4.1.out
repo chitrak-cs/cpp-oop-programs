@@ -1,0 +1,72 @@
+1D and 2D dynamic memory allocation by function
+Enter 1 for accessing 1D array
+Enter 2 for accessing 2D array
+Enter 3 to exit
+Enter your choice: Enter the number of elements: Enter the values:
+The required values are:
+7 8 9 
+
+1D and 2D dynamic memory allocation by function
+Enter 1 for accessing 1D array
+Enter 2 for accessing 2D array
+Enter 3 to exit
+Enter your choice: Enter how you want to allocate the 2D memory dynamically:
+Enter 1 to use the array of pointer method
+Enter 2 to use the pointer to pointer method using 2 malloc statement
+Enter 3 to use the pointer to pointer method using 1 malloc statement
+Enter 4 to use the pointer to an array method
+Enter 5 to exit the program
+Enter your choice: Enter the number of rows: Enter the number of columns: Enter the values:
+The required values are:
+1 2 
+3 4 
+
+1D and 2D dynamic memory allocation by function
+Enter 1 for accessing 1D array
+Enter 2 for accessing 2D array
+Enter 3 to exit
+Enter your choice: Enter how you want to allocate the 2D memory dynamically:
+Enter 1 to use the array of pointer method
+Enter 2 to use the pointer to pointer method using 2 malloc statement
+Enter 3 to use the pointer to pointer method using 1 malloc statement
+Enter 4 to use the pointer to an array method
+Enter 5 to exit the program
+Enter your choice: Enter the number of rows: Enter the number of columns: Enter the values:
+The required values are:
+1 2 
+3 4 
+
+1D and 2D dynamic memory allocation by function
+Enter 1 for accessing 1D array
+Enter 2 for accessing 2D array
+Enter 3 to exit
+Enter your choice: Enter how you want to allocate the 2D memory dynamically:
+Enter 1 to use the array of pointer method
+Enter 2 to use the pointer to pointer method using 2 malloc statement
+Enter 3 to use the pointer to pointer method using 1 malloc statement
+Enter 4 to use the pointer to an array method
+Enter 5 to exit the program
+Enter your choice: Enter the number of rows: Enter the number of columns: Enter the values:
+The required values are:
+1 2 3 
+4 5 6 
+
+1D and 2D dynamic memory allocation by function
+Enter 1 for accessing 1D array
+Enter 2 for accessing 2D array
+Enter 3 to exit
+Enter your choice: Enter how you want to allocate the 2D memory dynamically:
+Enter 1 to use the array of pointer method
+Enter 2 to use the pointer to pointer method using 2 malloc statement
+Enter 3 to use the pointer to pointer method using 1 malloc statement
+Enter 4 to use the pointer to an array method
+Enter 5 to exit the program
+Enter your choice: Enter the number of rows: Enter the number of columns: Enter the values of the 2-D array: The input values of the 2-D array are: 
+1 2 
+3 4 
+
+1D and 2D dynamic memory allocation by function
+Enter 1 for accessing 1D array
+Enter 2 for accessing 2D array
+Enter 3 to exit
+Enter your choice: Thank You

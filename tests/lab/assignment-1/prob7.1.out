@@ -1,0 +1,63 @@
+Enter your choice: 
+Enter 1 to add student data 
+Enter 2 for delete 
+Enter 3 for Display 
+Enter 4 for exit
+Enter roll number: 
+Enter score of the student: 
+Enter the student name: 
+Student added 
+Enter your choice: 
+Enter 1 to add student data 
+Enter 2 for delete 
+Enter 3 for Display 
+Enter 4 for exit
+Enter roll number: 
+Enter score of the student: 
+Enter the student name: 
+Student added 
+Enter your choice: 
+Enter 1 to add student data 
+Enter 2 for delete 
+Enter 3 for Display 
+Enter 4 for exit
+Enter roll number: 
+Enter score of the student: 
+Enter the student name: 
+Student added 
+Enter your choice: 
+Enter 1 to add student data 
+Enter 2 for delete 
+Enter 3 for Display 
+Enter 4 for exit
+Roll 	 Name 		 Score 
+1 	 Asha 		 80.500000 
+2 	 Ravi 		 70.000000 
+3 	 Meera 		 90.000000 
+Enter your choice: 
+Enter 1 to add student data 
+Enter 2 for delete 
+Enter 3 for Display 
+Enter 4 for exit
+Enter the roll of the student to be deleted:
+Student record deleted 
+Enter your choice: 
+Enter 1 to add student data 
+Enter 2 for delete 
+Enter 3 for Display 
+Enter 4 for exit
+Roll 	 Name 		 Score 
+1 	 Asha 		 80.500000 
+3 	 Meera 		 90.000000 
+Enter your choice: 
+Enter 1 to add student data 
+Enter 2 for delete 
+Enter 3 for Display 
+Enter 4 for exit
+Enter the roll of the student to be deleted:
+No records found 
+Enter your choice: 
+Enter 1 to add student data 
+Enter 2 for delete 
+Enter 3 for Display 
+Enter 4 for exit

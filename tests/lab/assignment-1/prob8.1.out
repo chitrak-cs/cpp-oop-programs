@@ -1,0 +1,73 @@
+Enter the number of data:
+Enter the name: 
+Enter the roll of the student:
+Enter the score of the student: 
+Enter the name: 
+Enter the roll of the student:
+Enter the score of the student: 
+Enter the name: 
+Enter the roll of the student:
+Enter the score of the student: 
+name:			roll:	score
+Asha		2	90.000000
+Ravi		3	70.000000
+Meera		1	80.000000
+
+Sort the array in different methods:
+Enter 1 to sort by roll in ascending order
+Enter 2 to sort by roll in descending order
+Enter 3 to sort by score in increasing order
+Enter 4 to sort by score in descending order
+Enter 5 to exit:
+Enter 5 to Exit
+Sorted 
+name:			roll:	score
+Meera		1	80.000000
+Asha		2	90.000000
+Ravi		3	70.000000
+
+Sort the array in different methods:
+Enter 1 to sort by roll in ascending order
+Enter 2 to sort by roll in descending order
+Enter 3 to sort by score in increasing order
+Enter 4 to sort by score in descending order
+Enter 5 to exit:
+Enter 5 to Exit
+Sorted 
+name:			roll:	score
+Ravi		3	70.000000
+Asha		2	90.000000
+Meera		1	80.000000
+
+Sort the array in different methods:
+Enter 1 to sort by roll in ascending order
+Enter 2 to sort by roll in descending order
+Enter 3 to sort by score in increasing order
+Enter 4 to sort by score in descending order
+Enter 5 to exit:
+Enter 5 to Exit
+Sorted 
+name:			roll:	score
+Ravi		3	70.000000
+Meera		1	80.000000
+Asha		2	90.000000
+
+Sort the array in different methods:
+Enter 1 to sort by roll in ascending order
+Enter 2 to sort by roll in descending order
+Enter 3 to sort by score in increasing order
+Enter 4 to sort by score in descending order
+Enter 5 to exit:
+Enter 5 to Exit
+Sorted 
+name:			roll:	score
+Asha		2	90.000000
+Meera		1	80.000000
+Ravi		3	70.000000
+
+Sort the array in different methods:
+Enter 1 to sort by roll in ascending order
+Enter 2 to sort by roll in descending order
+Enter 3 to sort by score in increasing order
+Enter 4 to sort by score in descending order
+Enter 5 to exit:

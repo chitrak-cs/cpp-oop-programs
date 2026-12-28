@@ -1,0 +1,23 @@
+# Build output
+build/
+*.exe
+*.o
+*.obj
+*.out
+!tests/**/*.out
+*.dll
+
+# Files written by the programs when they run
+new.txt
+temp.txt
+data.dat
+Book.txt
+students.txt
+faculty.txt
+transactions.txt
+
+# Editors and OS
+.vscode/
+.idea/
+*.swp
+.DS_Store

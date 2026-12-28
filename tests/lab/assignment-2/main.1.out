@@ -1,0 +1,142 @@
+Enter the operation to perform:
+Enter 1 to Add a record
+Enter 2 to Display all records
+Enter 3 to search for a record
+Enter 4 to edit a record
+Enter 5 to delete a record logically
+Enter 6 to delete a record physically
+Enter 0 to Exit
+Enter the roll number of the student:
+Enter the name of the student:
+Enter the marks one by one:
+Record added successfully!
+Enter the operation to perform:
+Enter 1 to Add a record
+Enter 2 to Display all records
+Enter 3 to search for a record
+Enter 4 to edit a record
+Enter 5 to delete a record logically
+Enter 6 to delete a record physically
+Enter 0 to Exit
+Enter the roll number of the student:
+Enter the name of the student:
+Enter the marks one by one:
+Record added successfully!
+Enter the operation to perform:
+Enter 1 to Add a record
+Enter 2 to Display all records
+Enter 3 to search for a record
+Enter 4 to edit a record
+Enter 5 to delete a record logically
+Enter 6 to delete a record physically
+Enter 0 to Exit
+Enter the roll number of the student:
+Enter the name of the student:
+Enter the marks one by one:
+Record added successfully!
+Enter the operation to perform:
+Enter 1 to Add a record
+Enter 2 to Display all records
+Enter 3 to search for a record
+Enter 4 to edit a record
+Enter 5 to delete a record logically
+Enter 6 to delete a record physically
+Enter 0 to Exit
+Enter the roll number of the student:
+Roll number already exists! Please enter a unique roll number!
+Enter the operation to perform:
+Enter 1 to Add a record
+Enter 2 to Display all records
+Enter 3 to search for a record
+Enter 4 to edit a record
+Enter 5 to delete a record logically
+Enter 6 to delete a record physically
+Enter 0 to Exit
+Enter the roll number of the student to search:
+Record found:
+Roll	Name	Marks1	Marks2	Marks3	Marks4	Marks5	Total
+2	Ravi	1	2	3	4	5	15
+Enter the operation to perform:
+Enter 1 to Add a record
+Enter 2 to Display all records
+Enter 3 to search for a record
+Enter 4 to edit a record
+Enter 5 to delete a record logically
+Enter 6 to delete a record physically
+Enter 0 to Exit
+Enter the roll number of the student to edit:
+Record found. Enter new details:
+Enter the name of the student:
+Enter the marks one by one:
+The record updated successfully
+Enter the operation to perform:
+Enter 1 to Add a record
+Enter 2 to Display all records
+Enter 3 to search for a record
+Enter 4 to edit a record
+Enter 5 to delete a record logically
+Enter 6 to delete a record physically
+Enter 0 to Exit
+Roll		Name	Total
+1	Asha		150
+2	Ravi		25
+3	Meera		45
+Enter the operation to perform:
+Enter 1 to Add a record
+Enter 2 to Display all records
+Enter 3 to search for a record
+Enter 4 to edit a record
+Enter 5 to delete a record logically
+Enter 6 to delete a record physically
+Enter 0 to Exit
+Enter the roll number of the student to delete:
+The record deleted successfully from the database
+Enter the operation to perform:
+Enter 1 to Add a record
+Enter 2 to Display all records
+Enter 3 to search for a record
+Enter 4 to edit a record
+Enter 5 to delete a record logically
+Enter 6 to delete a record physically
+Enter 0 to Exit
+Roll		Name	Total
+2	Ravi		25
+3	Meera		45
+Enter the operation to perform:
+Enter 1 to Add a record
+Enter 2 to Display all records
+Enter 3 to search for a record
+Enter 4 to edit a record
+Enter 5 to delete a record logically
+Enter 6 to delete a record physically
+Enter 0 to Exit
+Enter the roll number of the student to delete:
+The record was logically deleted.
+Enter the operation to perform:
+Enter 1 to Add a record
+Enter 2 to Display all records
+Enter 3 to search for a record
+Enter 4 to edit a record
+Enter 5 to delete a record logically
+Enter 6 to delete a record physically
+Enter 0 to Exit
+Roll		Name	Total
+3	Meera		45
+Enter the operation to perform:
+Enter 1 to Add a record
+Enter 2 to Display all records
+Enter 3 to search for a record
+Enter 4 to edit a record
+Enter 5 to delete a record logically
+Enter 6 to delete a record physically
+Enter 0 to Exit
+Enter the roll number of the student to search:
+No record found with the given roll number!
+Enter the operation to perform:
+Enter 1 to Add a record
+Enter 2 to Display all records
+Enter 3 to search for a record
+Enter 4 to edit a record
+Enter 5 to delete a record logically
+Enter 6 to delete a record physically
+Enter 0 to Exit

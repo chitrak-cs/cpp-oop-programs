@@ -1,0 +1,28 @@
+1. Add New Member
+2. Add New Book
+3. Process Transaction (Issue/Return)
+4. View Available Books
+5. Exit
+Enter your choice: 
+ Books Available
+  ID: B2, Sl.No: 1, Title: Java (Available)
+1. Add New Member
+2. Add New Book
+3. Process Transaction (Issue/Return)
+4. View Available Books
+5. Exit
+Enter your choice: Enter Transaction Type (I for Issue, R for Return): Enter Member ID: Enter Book ID: Enter Serial Number: Enter Date (DD/MM/YYYY): 1. Add New Member
+2. Add New Book
+3. Process Transaction (Issue/Return)
+4. View Available Books
+5. Exit
+Enter your choice: 
+ Books Available
+  ID: B1, Sl.No: 1, Title: Cpp (Available)
+  ID: B2, Sl.No: 1, Title: Java (Available)
+1. Add New Member
+2. Add New Book
+3. Process Transaction (Issue/Return)
+4. View Available Books
+5. Exit
+Enter your choice: Exiting...
